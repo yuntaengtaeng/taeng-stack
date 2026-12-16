@@ -1,0 +1,23 @@
+# taeng-stack
+
+개발 원칙과 작업 절차를 Claude Code 세션에 적용하는 개인용 플러그인.
+
+- 세션을 시작하면 핵심 원칙만 전달하고, 상세 절차와 지식은 필요할 때만 읽는다.
+- 설계, 테스트, 검증, 설명, 글쓰기에 쓰는 스킬 21개를 담았다.
+
+## 시작
+
+Node.js 20 이상과 Claude Code가 필요하다.
+
+```sh
+git clone https://github.com/yuntaengtaeng/taeng-stack.git
+claude --plugin-dir ./taeng-stack/v1
+```
+
+새 세션에서 `/taeng-stack:taeng-help`를 실행하면 스킬과 호출 예시를 안내한다.
+
+## 버전
+
+| 폴더 | 내용 |
+| --- | --- |
+| [v1](v1/README.md) | 첫 버전. 스킬 목록과 자세한 사용법 |
