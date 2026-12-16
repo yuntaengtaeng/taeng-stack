@@ -21,3 +21,7 @@ claude --plugin-dir ./taeng-stack/v1
 | 폴더 | 내용 |
 | --- | --- |
 | [v1](v1/README.md) | 첫 버전. 스킬 목록과 자세한 사용법 |
+
+## 라이선스
+
+[MIT](LICENSE)
