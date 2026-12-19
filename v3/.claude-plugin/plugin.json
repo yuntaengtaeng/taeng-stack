@@ -1,0 +1,8 @@
+{
+  "name": "taeng-stack",
+  "version": "3.0.0-alpha.1",
+  "description": "작업별 개발 절차와 근거 중심의 설계·검증 도구",
+  "author": {
+    "name": "taeng"
+  }
+}

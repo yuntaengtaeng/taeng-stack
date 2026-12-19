@@ -22,7 +22,8 @@ claude --plugin-dir ./taeng-stack/v2
 
 | 폴더 | 내용 |
 | --- | --- |
-| [v2](v2/README.md) | 최신. 리뷰, 리팩터링 절차와 검증 지도 추가 |
+| [v3](v3/README.md) | 개발 중. 설계 원칙 4개와 설계 비교 절차 |
+| [v2](v2/README.md) | 안정 버전. 리뷰, 리팩터링 절차와 검증 지도 추가 |
 | [v1](v1/README.md) | 첫 버전 |
 
 ## 라이선스
