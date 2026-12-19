@@ -1,4 +1,4 @@
-# taeng-stack v3 (개발 중)
+# taeng-stack v3.0.0
 
 개발 원칙과 협업 원칙을 세션에 적용하고, 요청에 맞는 절차와 지식만 읽는 Claude Code 플러그인이다.
 
